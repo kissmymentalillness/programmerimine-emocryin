@@ -93,6 +93,11 @@ def square(külg: float):
 
 #5
 def min_max(numbers: list):
+    """
+    Funktsioon, mis võtab argumendiks arvude loendi ja tagastab kaks arvu: 
+    kõigepealt väikseima, siis suurima.
+    numbers: list, arvude loend
+    """
     return min(numbers), max(numbers)
 
 #9
@@ -125,3 +130,9 @@ def grade(punktid: int):
         return 3
     else:
         return 2
+
+#11
+def bank(a, years):
+  for _ in range(years):
+    a = a * 1.10 
+  return a
