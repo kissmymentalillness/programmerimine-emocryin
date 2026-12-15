@@ -26,20 +26,20 @@ def nelinurk(laius: float, kõrgus: float) -> float:
         S = 0
         P = 0
     return S,P
-# def tervita_keelega(nimi: str, keel="et"):
-#     """
-#     Funktsioon tervitab kasutajat nime ja keele järgi
-#     nimi: str, kasutaja nimi
-#     keel: str, kasutaja eelistatud keel, vaikimisi "et" (eesti keel)
-#     """
-#     if keel == "et":
-#         print(f"Tere, {nimi}!")
-#     elif keel == "en":
-#         print(f"Hello, {nimi}!")
-#     elif keel == "ru":
-#         print(f"Привет, {nimi}!")
-#     else: 
-#         print(f"Tere, {nimi}! (keel pole toetatud)")
+def tervita_keelega(nimi: str, keel="et"):
+    """
+    Funktsioon tervitab kasutajat nime ja keele järgi
+    nimi: str, kasutaja nimi
+    keel: str, kasutaja eelistatud keel, vaikimisi "et" (eesti keel)
+    """
+    if keel == "et":
+        print(f"Tere, {nimi}!")
+    elif keel == "en":
+        print(f"Hello, {nimi}!")
+    elif keel == "ru":
+        print(f"Привет, {nimi}!")
+    else: 
+        print(f"Tere, {nimi}! (keel pole toetatud)")
 
 #global muutuja/konstant
 KAIBEMAKS=0.24
