@@ -1,0 +1,62 @@
+﻿from math import factorial
+
+
+def tervita(nimi: str):
+    print("Tere,", nimi + "!")
+
+def korruta(a: float, b: float) -> float:
+    """
+    
+    Funktsioon korrutab kaks arvu.
+    a: float, esimene arv
+    b: float; teine arv
+    """
+    return a * b
+
+def nelinurk(laius: float, kõrgus: float) -> float:
+    """
+    Funktsioon arvutab nelinurga S ja P
+    laius: float, nelinurga laius
+    kõrgus : float, nelinurga kõrgus
+    """
+    if laius>0 and kõrgus>0:
+        S = laius * kõrgus
+        P = 2 * (laius + kõrgus)
+    else: 
+        S = 0
+        P = 0
+    return S,P
+def tervita_keelega(nimi: str, keel="et"):
+    """
+    Funktsioon tervitab kasutajat nime ja keele järgi
+    nimi: str, kasutaja nimi
+    keel: str, kasutaja eelistatud keel, vaikimisi "et" (eesti keel)
+    """
+    if keel == "et":
+        print(f"Tere, {nimi}!")
+    elif keel == "en":
+        print(f"Hello, {nimi}!")
+    elif keel == "ru":
+        print(f"Привет, {nimi}!")
+    else: 
+        print(f"Tere, {nimi}! (keel pole toetatud)")
+
+#global muutuja/konstant
+KAIBEMAKS=0.24
+def arvuta_käibemaks(hind: float) -> float:
+    """
+    Funktsioon arvutab käibemaksu antud hinna põhjal
+    hind: float, toote hind ilma käibemaksuta
+    """
+    return round(hind * KAIBEMAKS, 2)
+
+#rekursiivne funktsioon
+def faktoriaal(n: int) -> int:
+    """
+    Funktsioon arvutab antud arvu faktoriaali
+    n: int, arv mille faktoriaali arvutame
+    """
+    if n == 0:
+        return 1
+    else:
+        return n * faktoriaal(n-1)
