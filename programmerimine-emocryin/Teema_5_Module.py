@@ -61,7 +61,7 @@ def faktoriaal(n: int) -> int:
     else:
         return n * faktoriaal(n-1)
 #Iseseisev töö 
-
+#1
 def arithmetic(a: float, b: float, op: str):
     """
     Funktsioon teostab lihtsaid aritmeetilisi tehteid kahe arvuga.
@@ -80,7 +80,7 @@ def arithmetic(a: float, b: float, op: str):
     else:
          return "Tundmatu tehe"
 
-
+#2
 def square(külg: float):
     """
     Funktsioon arvutab ruudu ümbermõõdu, pindala ja diagonaali külje pikkuse järgi.
@@ -91,7 +91,11 @@ def square(külg: float):
     diagonaal = round(külg * sqrt(2), 2)
     return (umbermoot, pindala, diagonaal)
 
+#5
+def min_max(numbers: list):
+    return min(numbers), max(numbers)
 
+#9
 def greet(nimi: str, keel="et"):
     """
     Funktsioon tervitab inimest vastavalt valitud keelele.
@@ -103,7 +107,7 @@ def greet(nimi: str, keel="et"):
         print(f"Tere, {nimi}!")
     elif keel == "en":
         print(f"Hello, {nimi}!")
-
+#18
 def grade(punktid: int):
     """
     Funktsioon tagastab hinde punktide (0-100) alusel.
@@ -121,4 +125,3 @@ def grade(punktid: int):
         return 3
     else:
         return 2
-
